@@ -1,4 +1,8 @@
-"""A beginner 10 ml roller perfume inspired by Coco Mademoiselle's notes."""
+"""A beginner 10 ml roller perfume inspired by Coco Mademoiselle's notes.
+
+Round 2: recipe text unchanged; the entry now self-checks its
+note list and length before writing entry.txt.
+"""
 
 import os
 
